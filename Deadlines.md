@@ -1,13 +1,11 @@
 Nathan: 
-* Buttons to different pages - Feb. 7 (Get it up & running)
+* Make Search Bar - Feb 16
 
 Shlok:
-* Bar Code Scanner - ?
-
-* Front End Design Work - Feb 14
+* Making Pages and Buttons (To show TA in lab) - Feb 14
 
 Bhagya: 
-* Brainstorming Design and layout - Feb 7
+* Put in Articles Researched by Charles - Feb 16
 
 Charles:
-* BMI Calculator & metric-imperial conversion - Feb 9
+* Research Articles - Feb 15
