@@ -12,3 +12,5 @@
 * Our content can come in the form of video essays and slideshows, along with articles, made on our end as well, to suit those who take information more "visually".
 * We can attach photos with links/citations to our articles; some of them could be from the internet and could include diagrams of various concepts, pictures of people, etc.
 * We can program our website to accept user cookies to, of course, get more browsing data.
+* Dark/light mode option, along with other visual settings.
+* Responsive design.
