@@ -22,7 +22,7 @@ Technically speaking, all the above features are implementable in a custom-made 
 # Part 2 - Prototype
 
 ![Screenshot 2025-02-17 182920](https://github.com/user-attachments/assets/dcc17418-839f-41b2-9ff7-333da4c38989)
-This is the Home page for our CyberCentury prototype made by one of our partners with HTML and CSS, which is stored in this repository. You can see that it has what would be the our website's logo formatted as "CyberCentury", a search engine, and a menu button containing our website's tab.
+This is the Home page for our CyberCentury prototype, stored in this repository, made by one of our partners with HTML and CSS before we as a group made our final decision to use Wix instead. You can see that it has what would be the our website's logo formatted as "CyberCentury", a search engine, and a menu button containing our website's tab.
 
 
 ![Screenshot 2025-02-17 182946](https://github.com/user-attachments/assets/24cd9873-8d83-47ef-a3a7-30edcdeb8538)
