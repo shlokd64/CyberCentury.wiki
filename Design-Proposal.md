@@ -1,3 +1,5 @@
+
+![Screenshot 2025-02-17 182920](https://github.com/user-attachments/assets/dcc17418-839f-41b2-9ff7-333da4c38989)
 # Part 1 - Ideate
 
 ## Ideas
