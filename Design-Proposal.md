@@ -1,5 +1,3 @@
-
-![Screenshot 2025-02-17 182920](https://github.com/user-attachments/assets/dcc17418-839f-41b2-9ff7-333da4c38989)
 # Part 1 - Ideate
 
 ## Ideas
@@ -23,4 +21,21 @@ Technically speaking, all the above features are implementable in a custom-made 
 
 # Part 2 - Prototype
 
-![CyberCentury Prototype Homepage]("C:\Users\bvith\OneDrive\Pictures\Screenshots\Screenshot 2025-02-17 182920.png")
+![Screenshot 2025-02-17 182920](https://github.com/user-attachments/assets/dcc17418-839f-41b2-9ff7-333da4c38989)
+This is the Home page for our CyberCentury prototype made by one of our partners, which is stored in this repository. You can see that it has what would be the our website's logo formatted as "CyberCentury", a search engine, and a menu button containing our website's tab.
+
+
+![Screenshot 2025-02-17 182946](https://github.com/user-attachments/assets/24cd9873-8d83-47ef-a3a7-30edcdeb8538)
+Clicking on the menu button opens up a slick navigation bar with buttons to each of our tabs.
+
+![Screenshot 2025-02-17 183213](https://github.com/user-attachments/assets/4190c418-ea1d-477b-b773-5c432224a8c4)
+For example, on the Artificial Intelligence tab, all our articles on AI could be displayed with previews something like this.
+
+![Screenshot 2025-02-17 183229](https://github.com/user-attachments/assets/12543473-624b-4c9f-a0b4-9fa8b1f2b574)
+This is just filler for the other 3 tabs, including this one on cybersecurity.
+
+![Screenshot 2025-02-17 183244](https://github.com/user-attachments/assets/8d5aea18-0299-4cd7-b309-bb5bcdd22b6d)
+This is our About page.
+
+![Screenshot 2025-02-17 183402](https://github.com/user-attachments/assets/06b80221-400c-424b-8117-7f57804dcc87)
+And this is our Contact page, with each of our names, student IDs, and university emails.
